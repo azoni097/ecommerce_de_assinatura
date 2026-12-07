@@ -28,10 +28,7 @@ O projeto foi construído **exclusivamente com Java**, sem frameworks ou bibliot
 - 👤 Cadastro de clientes;
 - 📋 Listagem dos planos de assinatura disponíveis;
 - 🛒 Contratação de um plano por cliente;
-- 🔄 Troca de plano (upgrade ou downgrade);
-- ❌ Cancelamento de assinatura;
 - 💳 Consulta do status e do valor mensal de cada assinatura;
-- 🛡️ Validação de entradas inválidas (campos vazios, opções inexistentes etc.);
 - 🧩 Código organizado em módulos e classes.
 
 ---
@@ -61,23 +58,6 @@ Execute o projeto no **IntelliJ IDEA**, **Eclipse** ou **VS Code** (com o *Exten
 4. Escolha um plano para contratar;
 5. Consulte, altere ou cancele a assinatura quando quiser;
 6. Use a opção de sair para encerrar o programa.
-
----
-
-## 🗺 Roadmap
-
-- [x] Cadastro de clientes
-- [x] Listagem e contratação de planos
-- [x] Código modularizado
-- [x] Conceitos de POO aplicados
-- [ ] Cancelamento e troca de plano
-- [ ] Simulação de cobrança mensal
-- [ ] Cupons de desconto
-- [ ] Salvar dados em arquivo
-- [ ] Tratamento de exceções personalizado
-- [ ] Aplicar herança e polimorfismo (ex.: diferentes tipos de plano)
-- [ ] Integração com banco de dados (MySQL)
-- [ ] Interface web ou gráfica
 
 ---
 
