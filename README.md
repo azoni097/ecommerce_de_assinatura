@@ -1,8 +1,8 @@
 <div align="center">
 
-# 📦 E-commerce de Assinatura em Java
+# 📦 E-commerce de Assinatura
 
-**Um sistema de console desenvolvido em Java puro para gerenciar planos, clientes e assinaturas, aplicando conceitos de Programação Orientada a Objetos.**
+**Um sistema de console desenvolvido em Java para gerenciar planos, clientes e assinaturas, aplicando conceitos de Programação Orientada a Objetos.**
 
 </div>
 
