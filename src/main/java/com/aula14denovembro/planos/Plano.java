@@ -10,7 +10,7 @@ public class Plano {
     Double mensalidade;
 
     String[] plano = {"Mensal", "Semestral", "Anual"}; //Precisa sempre ser do mesmo tipo
-    Double[] precosPlanos = {56.23, 169.56, 256.23};
+    public Double[] precosPlanos = {56.23, 169.56, 256.23};
 
     public void exibirCatalogoPlanos(){
         System.out.println("\n" + plano[0] + " R$" + precosPlanos[0]);
